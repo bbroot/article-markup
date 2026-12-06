@@ -14,7 +14,7 @@
 
 - [模板 AI 生成规范](/docs/spec-template.md): AI 生成统一模板的固定字段规范（配色对比度/字体白名单/8 种 layout/个性维度/自检清单）
 - [模板发文要求规范](/docs/template-requirements.md): 23 套模板的适用文体与硬性排版参数总表，渲染逐字执行；含唯一模板锁定行为
-- [微信模板注册表](/renderers/wechat/templates.json): 23 套微信模板全量（结构×字号×配色×组件样式）
+- [微信模板注册表](/renderers/wechat/templates.json): 26 套微信模板全量（结构×字号×配色×组件样式）
 - [通用模板注册表](/renderers/reference/templates.json): 可移植子集（配色/字体栈/字号/间距），用户可自建模板
 
 ## 平台接入

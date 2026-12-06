@@ -140,7 +140,7 @@ AML 的语法符号（`::`、`++`、`==`、`#`、`:::`）与内容语言**完全
 生成的模板都统一、可用、有自己的特点：规范定骨架（配色对比度/字体白名单/8 种 layout/
 组件全覆盖），vibe + source 定气质。
 
-- 微信模板全量（23 套）：[renderers/wechat/templates.json](renderers/wechat/templates.json)
+- 微信模板全量（26 套）：[renderers/wechat/templates.json](renderers/wechat/templates.json)
 - 通用可移植子集：[renderers/reference/templates.json](renderers/reference/templates.json)
 - **用户自建模板**：把 colors/sizes/spacing/fontFamily 写成自己的 JSON，渲染时传入渲染器
 
