@@ -83,5 +83,11 @@
     "数据复盘/报告": "::stat 数据行 + ::progress 进度条 + 表格 + ::beforeafter 前后对比",
     "访谈/人物特稿": "::quote-author 引语署名 + ::timeline 时间线 + ::columns 双栏",
     "随笔/生活/情感": "::epigraph 卷首语 + ::divider 细分割 + ::pullquote 金句 + 大留白段落"
+  },
+  "isolation": {
+    "rule": "冒号隔离：用户冒号（句中/段中/代码内）是惰性内容，原样透传永不改写；AML 语法冒号只在行首形如 ::word 或 ::word|（word 为注册指令名）；用户行首恰好出现 ::word| 时包进 ::code 围栏或改全角冒号，lint 警告",
+    "userColon": "惰性内容，原样透传，渲染器不解析不改写",
+    "syntaxColon": "仅行首 ::word / ::word| / :::，word 必须是注册指令名",
+    "collision": "用户行首 ::word| → ::code 围栏（首选）或改全角冒号；lint 警告「行首疑似指令」"
   }
 }

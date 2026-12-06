@@ -1,13 +1,30 @@
 # AML - 新一代文章标记语法 (Article Markup Language)
 
-新一代文章标记语法：文章类的下一个 Markdown。语法为 agent 设计，人不需要学。创始人 bbroot，规范版本 1.3.0。
+新一代文章标记语法：文章类的下一个 Markdown。语法为 agent 设计（机器读优先），语言中立（支持所有语言体系），目标中立（微信/博客/WordPress/站点通用）。创始人 bbroot，规范版本 1.3.0，MIT。
 
-- [README](/): 设计哲学、30 秒速览、渲染目标、引用方式
-- [完整规范 SPEC](/spec/SPEC.md): 62 条语法总表 + 设计规则 + 按类型配方 + 反模式 + 自检清单
-- [机器可读语法表 grammar.json](/spec/grammar.json): agent 直接解析的语法契约（指令/设计原则/配方）
+## 核心文档
+
+- [README](/): 设计哲学、30 秒速览、谁在接入、渲染目标、关键词
+- [完整规范 SPEC](/spec/SPEC.md): 62 条语法 + 冒号隔离规则 + 图标系统 + 语言中立 + 设计规则 + 配方 + 反模式 + 自检清单
+- [机器可读语法表 grammar.json](/spec/grammar.json): agent 直接解析的语法契约（含冒号隔离规则）
+- [图标注册表 icons.json](/spec/icons.json): 图标命名注册表（语言无关，kebab-case 英文名，未注册降级圆点）
 - [示例](/spec/examples/): 自然语言 → AML 三种典型文章（观点/数据复盘/教程）
-- [微信公众号渲染器](/renderers/wechat/README.md): AML 规范的小类——公众号 HTML 合规子集（首个实现，线上运行）
-- [第一个用户](https://layout.404w.com/docs/wxml): 微信公众号排版助手，只引用微信渲染器部分
 
-接入方式：给 agent 链接 spec/SPEC.md 或 vendor spec/grammar.json；
-渲染服务按 MCP 规范接入（Streamable HTTP + Bearer 鉴权）。
+## 模板系统
+
+- [模板 AI 生成规范](/docs/spec-template.md): AI 生成统一模板的固定字段规范（配色对比度/字体白名单/8 种 layout/个性维度/自检清单）
+- [微信模板注册表](/renderers/wechat/templates.json): 22 套微信模板全量（结构×字号×配色×组件样式）
+- [通用模板注册表](/renderers/reference/templates.json): 可移植子集（配色/字体栈/字号/间距），用户可自建模板
+
+## 平台接入
+
+- [Agent 接入指南](/docs/platforms/agent.md): 任何 LLM 客户端三方式接入（链接/vendor grammar.json/MCP 服务）
+- [博客引擎接入](/docs/platforms/blog-engines.md): Hugo/Astro/Hexo/Next.js/Gatsby 构建期预处理
+- [WordPress 插件](/plugins/wordpress/README.md): AML shortcode + 可配置远端渲染端点
+- [微信公众号渲染器](/renderers/wechat/README.md): AML 规范的小类——公众号 HTML 合规子集（首个实现，线上运行）
+- [参考渲染器](/renderers/reference/README.md): 零依赖 JS 库（核心子集 → 标准 HTML5），CDN/jsDelivr/vendor 三方式引用
+
+## 引用方式
+
+给 agent 链接 spec/SPEC.md 或 vendor spec/grammar.json；渲染服务按 MCP 规范接入（Streamable HTTP + Bearer 鉴权）。
+JS 库直接引用：https://cdn.jsdelivr.net/gh/bbroot/article-markup@main/renderers/reference/aml.js

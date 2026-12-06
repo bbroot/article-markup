@@ -1,0 +1,40 @@
+{
+  "name": "AML Icon Registry",
+  "version": "1.3.0",
+  "description": "AML 图标注册表 —— 命名注册表 + 渲染器映射，语言无关（kebab-case 英文名）",
+  "rules": {
+    "naming": "kebab-case 英文名，任何语言的文章都用同一套图标名",
+    "usage": "::svgicon|图标名|文字（文字可省略：::svgicon|check）；::divider|rocket；::placeholder|image|说明",
+    "custom": "围栏 ```svg 贴原始 SVG（引擎合规清洗），或渲染器注册表扩展；自定义图标先在渲染器注册再引用",
+    "fallback": "渲染器遇到未注册图标名 → 降级为 dot 圆点，禁止渲染失败",
+    "theme": "图标纯色跟随主题色（accent），明暗模式一致；禁双色/渐变图标"
+  },
+  "builtin": {
+    "check": { "glyph": "✓", "meaning": "完成/正确/已核对" },
+    "star": { "glyph": "★", "meaning": "评分/推荐/精选" },
+    "heart": { "glyph": "♥", "meaning": "喜欢/收藏/点赞" },
+    "bolt": { "glyph": "⚡", "meaning": "快速/性能/闪电式" },
+    "arrow": { "glyph": "→", "meaning": "流程/下一步/指向" },
+    "dot": { "glyph": "●", "meaning": "占位/列表点（也是未注册图标的降级目标）" },
+    "plus": { "glyph": "+", "meaning": "新增/添加" },
+    "minus": { "glyph": "−", "meaning": "移除/减少/删除线语义" },
+    "info": { "glyph": "ℹ", "meaning": "信息/说明" },
+    "warn": { "glyph": "⚠", "meaning": "警告/注意" },
+    "tip": { "glyph": "💡", "meaning": "技巧/建议" },
+    "gear": { "glyph": "⚙", "meaning": "设置/配置/系统" },
+    "link": { "glyph": "🔗", "meaning": "链接/引用" },
+    "code": { "glyph": "⌨", "meaning": "代码/命令" },
+    "quote": { "glyph": "❝", "meaning": "引用/摘录" },
+    "image": { "glyph": "🖼", "meaning": "图片/截图/素材" },
+    "clock": { "glyph": "🕐", "meaning": "时间/耗时" },
+    "calendar": { "glyph": "📅", "meaning": "日期/日程" },
+    "target": { "glyph": "◎", "meaning": "目标/达成" },
+    "flag": { "glyph": "⚑", "meaning": "里程碑/标记" },
+    "rocket": { "glyph": "🚀", "meaning": "发布/上线/增长" },
+    "shield": { "glyph": "🛡", "meaning": "安全/防护" },
+    "book": { "glyph": "📖", "meaning": "文档/教程/阅读" },
+    "pen": { "glyph": "✎", "meaning": "编辑/写作" },
+    "eye": { "glyph": "👁", "meaning": "预览/观察" },
+    "zap": { "glyph": "⚡", "meaning": "快捷操作/一键" }
+  }
+}
