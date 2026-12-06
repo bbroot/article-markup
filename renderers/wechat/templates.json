@@ -773,6 +773,43 @@
       "emphasis": "bold",
       "divider": "· · ·",
       "ending": true
+    },
+    {
+      "id": "center-simple",
+      "name": "全居中简约",
+      "category": "通用",
+      "version": 1,
+      "license": "free",
+      "sku": "wxmp-center-simple",
+      "price_cents": 0,
+      "vibe": "所有文字一律居中：每行文字都居中，标题/正文/引用/列表全部居中，简约无装饰",
+      "source": "微信公众号排版助手",
+      "layout": "minimal",
+      "fontFamily": "\"PingFang SC\", \"Microsoft YaHei\", \"sans-serif\"",
+      "colors": {
+        "body": "rgba(0,0,0,0.9)",
+        "head": "#222222",
+        "accent": "#222222",
+        "muted": "#999999"
+      },
+      "sizes": {
+        "body": 16,
+        "h2": 18,
+        "h3": 16,
+        "caption": 12,
+        "lead": 16
+      },
+      "lineHeight": "2em",
+      "letterSpacing": "0.5px",
+      "align": "center",
+      "indent": "0em",
+      "h2Style": "center",
+      "h3Style": "bold",
+      "leadStyle": "normal",
+      "quoteStyle": "plain",
+      "emphasis": "bold",
+      "divider": "· · ·",
+      "ending": true
     }
   ]
 }
