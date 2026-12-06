@@ -1,6 +1,6 @@
 {
  "name": "AML 微信渲染器模板注册表",
- "version": "1.4.0",
+ "version": "1.5.0",
  "description": "AML 微信渲染器的模板注册表（结构 layout × 字号 × 配色 × 组件样式），26 套",
  "note": "license=free 的模板任何人可用；premium 模板仅站点会员可用（开源仓库只导出结构定义，不含站点会员权益）",
  "templates": [
@@ -457,7 +457,8 @@
    "quoteStyle": "plain",
    "emphasis": "bold",
    "divider": "· · ·",
-   "ending": true
+   "ending": true,
+   "h2Prefix": ""
   },
   {
    "id": "tech-ink",
@@ -778,11 +779,11 @@
    "id": "center-simple",
    "name": "全居中简约",
    "category": "通用",
-   "version": 1,
+   "version": 2,
    "license": "free",
    "sku": "wxmp-center-simple",
    "price_cents": 0,
-   "vibe": "所有文字一律居中：每行文字都居中，标题/正文/引用/列表全部居中，简约无装饰",
+   "vibe": "所有文字一律居中：标题/正文/引用/金句/列表全部居中，金句上下 SVG 菱形装饰，简约而精致",
    "source": "微信公众号排版助手",
    "layout": "minimal",
    "fontFamily": "\"PingFang SC\", \"Microsoft YaHei\", \"sans-serif\"",
@@ -809,7 +810,8 @@
    "quoteStyle": "plain",
    "emphasis": "bold",
    "divider": "· · ·",
-   "ending": true
+   "ending": true,
+   "h2Prefix": ""
   },
   {
    "id": "doc-official",
