@@ -1,6 +1,6 @@
 {
   "name": "AML (Article Markup Language)",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "新一代文章标记语法 —— 目标中立的通用文章标记语言，语法为 agent 设计",
   "entry": "自然语言文章 → agent 按 SPEC 设计成 AML → 渲染器输出目标平台 HTML",
   "grammar": {
@@ -34,6 +34,7 @@
     "::grid": "图片网格区块开始",
     "图片URL": "网格图片（在 ::grid 内）",
     "::highlight|内容": "高亮内容块",
+    "::indent|2em": "段落首行缩进覆盖（中文排版规范：正文段落空两格；::indent|0em 或 none 关闭；作用于其后所有正文段落，含首段导语）",
     "::template|模板ID": "文档首行声明模板（如 ::template|kenba-breath），省略 style_id 时生效",
     "::theme|主题名": "换配色不换结构：深海蓝/暮色橙/橄榄绿/桃粉梦/赤陶土/午夜墨/珊瑚海/大地色（8 组，Coolors/ColorHunt 高赞方案）",
     "::quote|引用文本": "引用块（多行可用 | 分隔）",
