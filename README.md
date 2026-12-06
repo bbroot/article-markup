@@ -135,7 +135,7 @@ AML 的语法符号（`::`、`++`、`==`、`#`、`:::`）与内容语言**完全
 
 ## 模板系统：统一规范下的个性
 
-模板 = 固定结构 JSON（不是散文）。任何 AI 按 [docs/spec-template.md](docs/spec-template.md)
+模板 = 固定结构 JSON（不是散文）+ 发文要求。任何 AI 按 [docs/spec-template.md](docs/spec-template.md) 生成结构、按 [docs/template-requirements.md](docs/template-requirements.md) 执行硬参数
 生成的模板都统一、可用、有自己的特点：规范定骨架（配色对比度/字体白名单/8 种 layout/
 组件全覆盖），vibe + source 定气质。
 
