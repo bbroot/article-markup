@@ -1,6 +1,6 @@
 # 微信公众号渲染器 · AML 规范的小类
 
-> 首个实现 · 线上运行于 [微信公众号排版助手](https://layout.404w.com)
+> 首个实现 · 线上运行于 [微信公众号排版助手](https://pb.404w.com)
 > 本目录是 AML 通用规范的**平台合规子集**：通用语法原样保留，只追加微信侧约束。
 
 ## 定位
@@ -34,7 +34,7 @@ AML 规范目标中立；微信公众号只是渲染目标之一。本渲染器�
 
 ## 首个用户如何引用
 
-[微信公众号排版助手](https://layout.404w.com) 的引用方式：
+[微信公众号排版助手](https://pb.404w.com) 的引用方式：
 
 1. **契约源**：站点的 MCP `template_contract` 返回语法表，与
    [../../spec/grammar.json](../../spec/grammar.json) 保持一致（本渲染器不新增语法）
@@ -42,5 +42,5 @@ AML 规范目标中立；微信公众号只是渲染目标之一。本渲染器�
 3. **兜底**：`smart_layout` 自然语言一键排版（自动识别表格/引用/阅读时间行）
 4. **lint 自愈**：校验失败附逐行 fix 建议，agent 自我修正后重试
 
-接入端点：`POST https://layout.404w.com/mcp`（Authorization: Bearer 鉴权，
+接入端点：`POST https://pb.404w.com/mcp`（Authorization: Bearer 鉴权，
 Streamable HTTP，符合 MCP 规范）。

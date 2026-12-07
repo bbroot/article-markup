@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/github/license/bbroot/article-markup)](LICENSE)
 [![Version](https://img.shields.io/badge/spec-1.3.0-blue)](spec/SPEC.md)
 [![Renderers](https://img.shields.io/badge/renderers-3%20%E5%AE%9A%E4%B9%89%20%C2%B7%201%E7%BA%BF%E4%B8%8A-success)](#渲染目标微信只是其中一个小类)
-[![First User](https://img.shields.io/badge/first%20user-%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%92%E7%89%88%E5%8A%A9%E6%89%8B-success)](https://layout.404w.com)
+[![First User](https://img.shields.io/badge/first%20user-%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E6%8E%92%E7%89%88%E5%8A%A9%E6%89%8B-success)](https://pb.404w.com)
 
 - **创始人**：bbroot
 - **规范版本**：1.3.0
@@ -177,11 +177,11 @@ AML 是**目标中立**的：规范不绑定任何平台，渲染器按目标平
 
 ## 第一个用户：微信公众号排版助手
 
-[微信公众号排版助手](https://layout.404w.com)（创始人 bbroot）是 AML 的**第一个用户**：
+[微信公众号排版助手](https://pb.404w.com)（创始人 bbroot）是 AML 的**第一个用户**：
 它只引用规范里的**微信渲染器小类**——通用语法 + 微信合规约束，不引用其他渲染目标。
 
-- 站点规范页：https://layout.404w.com/docs/wxml
-- 站点 MCP 端点：`POST https://layout.404w.com/mcp`（Bearer 鉴权）
+- 站点规范页：https://pb.404w.com/docs/wxml
+- 站点 MCP 端点：`POST https://pb.404w.com/mcp`（Bearer 鉴权）
 - 站点把 grammar.json 作为契约源，`template_contract` 返回的语法表与本仓库保持一致
 
 ## 贡献

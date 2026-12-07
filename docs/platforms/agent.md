@@ -42,7 +42,7 @@ Headers: Authorization: Bearer <key>
 兜底：smart_layout（自然语言一键排版）
 ```
 
-首个线上示例（微信渲染器）：`POST https://layout.404w.com/mcp`
+首个线上示例（微信渲染器）：`POST https://pb.404w.com/mcp`
 ——注册站点拿 `wxmp_` 开头 Key，按「我的专属连接」页的话术接入即可。
 
 ## 渲染器选择
