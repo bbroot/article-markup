@@ -44,7 +44,7 @@ render(amlSource, { accent = '#007AAA', baseClass = 'aml', template = null }) �
 | --- | --- |
 | 行内（加粗/高亮/下划线/删除线/代码/链接） | 微信合规约束（禁 flex/grid）→ wechat 渲染器 |
 | 结构（# / ## / ### / > / 表格 / 列表 / ---） | 模板系统（21 套）→ wechat 渲染器 |
-| 指令（note/pullquote/highlight/callout/quote/stat/toc/placeholder/author/signature/footer/progress/beforeafter/svgicon…） | 配色主题（8 组）→ wechat 渲染器 |
+| 指令（note/pullquote/highlight/callout/quote/stat/toc/placeholder/author/signature/footer/progress/beforeafter/svgicon…） | 配色主题（20 组）→ wechat 渲染器 |
 | 区块（timeline/steps/compare/checklist/columns/code/related） | SVG 指令（svgdiv/barchart/ring/reveal/stars）→ wechat 渲染器（平台合规清洗） |
 
 **扩展原则**：平台适配器在 `render()` 之上加平台约束（微信加合规、博客加 CSS 变量），

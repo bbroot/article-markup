@@ -1,5 +1,5 @@
 /*!
- * AML Reference Renderer v1.3.0
+ * AML Reference Renderer v1.3.1
  * 新一代文章标记语法（Article Markup Language）· 参考渲染器（核心子集 → 标准 HTML5）
  * 目标中立：零依赖、无构建、无全局污染（UMD）。所有平台适配器的起点。
  * 规范：https://github.com/bbroot/article-markup/blob/main/spec/SPEC.md
@@ -14,6 +14,7 @@
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const inline = (s) => esc(s)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>')
     .replace(/==(.+?)==/g, '<mark>$1</mark>')
     .replace(/\+\+(.+?)\+\+/g, '<u>$1</u>')
     .replace(/~~(.+?)~~/g, '<del>$1</del>')
@@ -28,8 +29,15 @@
       const [kind, body] = c.split('|');
       return `<aside class="aml-callout aml-callout-${esc((kind || 'info').trim())}">${inline(body || c)}</aside>`;
     },
-    quote: (c) => `<blockquote class="aml-quote">${inline(c).replace(/\n/g, '<br>')}</blockquote>`,
-    'quote-author': (c) => `<p class="aml-quote-author">${inline(c)}</p>`,
+    quote: (c) => `<blockquote class="aml-quote">${c.split(/\n|\|/).map((s) => inline(s.trim())).filter(Boolean).join('<br>')}</blockquote>`,
+    'quote-author': (c) => {
+      const parts = c.split('|');
+      const author = parts.length > 1 ? parts.pop() : '';
+      const text = parts.join('|');
+      return text
+        ? `<blockquote class="aml-pullquote">${inline(text)}<footer class="aml-quote-author">—— ${esc(author)}</footer></blockquote>`
+        : `<p class="aml-quote-author">${inline(c)}</p>`;
+    },
     toc: (c) => `<nav class="aml-toc"><ol>${c.split('|').map((t) => `<li>${inline(t)}</li>`).join('')}</ol></nav>`,
     stat: (c) => `<p class="aml-stat">${inline(c)}</p>`,
     divider: () => '<hr class="aml-divider">',
@@ -129,6 +137,7 @@
 .aml p{margin:12px 0;line-height:1.8}
 .aml-note{border-left:4px solid ${o.accent};background:#f6f8fa;padding:12px 16px;margin:16px 0;border-radius:0 8px 8px 0}
 .aml-pullquote{font-size:20px;font-weight:600;text-align:center;margin:24px 0;color:${o.accent}}
+.aml-quote-author{display:block;font-size:14px;font-weight:400;text-align:right;color:#888;margin-top:8px}
 .aml-quote{border-left:4px solid ${o.accent};padding:8px 16px;color:#555;margin:16px 0}
 .aml-stat{font-size:18px;font-weight:600;color:${o.accent};margin:16px 0}
 .aml-progress{background:#eee;border-radius:99px;height:14px;position:relative;margin:12px 0}
