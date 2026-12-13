@@ -53,7 +53,7 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#222222",
-    "accent": "#FF6827",
+    "accent": "#C7511E",
     "muted": "#888888"
    },
    "sizes": {
@@ -159,8 +159,8 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#FD4606",
-    "accent": "#FD4606",
-    "muted": "#A7A7A7"
+    "accent": "#DA3C05",
+    "muted": "#8C8C8C"
    },
    "sizes": {
     "body": 15,
@@ -194,7 +194,7 @@
    "colors": {
     "body": "#222222",
     "head": "#222222",
-    "accent": "#00997F",
+    "accent": "#00846D",
     "muted": "#888888"
    },
    "sizes": {
@@ -229,7 +229,7 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#000000",
-    "accent": "#D93F3F",
+    "accent": "#D53E3E",
     "muted": "#888888"
    },
    "sizes": {
@@ -264,7 +264,7 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#222222",
-    "accent": "#2B2B2B",
+    "accent": "#333333",
     "muted": "#7B7F83"
    },
    "sizes": {
@@ -441,7 +441,7 @@
    "colors": {
     "body": "#222222",
     "head": "#222222",
-    "accent": "#8B8787",
+    "accent": "#787474",
     "muted": "#888888"
    },
    "sizes": {
@@ -512,7 +512,7 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#222222",
-    "accent": "#FF4C00",
+    "accent": "#D64000",
     "muted": "#888888"
    },
    "sizes": {
@@ -582,7 +582,7 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#222222",
-    "accent": "#3998E0",
+    "accent": "#2E7AB3",
     "muted": "#888888"
    },
    "sizes": {
@@ -724,7 +724,7 @@
     "body": "rgba(0,0,0,0.9)",
     "head": "#1a1a1a",
     "accent": "#1a1a1a",
-    "muted": "#999999"
+    "muted": "#8D8D8D"
    },
    "sizes": {
     "body": 15,
@@ -760,7 +760,7 @@
     "body": "rgba(0,0,0,0.9)",
     "head": "#1a1a1a",
     "accent": "#1a1a1a",
-    "muted": "#999999"
+    "muted": "#8D8D8D"
    },
    "sizes": {
     "body": 16,
@@ -797,7 +797,7 @@
     "body": "rgba(0,0,0,0.9)",
     "head": "#222222",
     "accent": "#222222",
-    "muted": "#999999"
+    "muted": "#8D8D8D"
    },
    "sizes": {
     "body": 16,
@@ -902,7 +902,7 @@
    "colors": {
     "body": "rgba(0,0,0,0.9)",
     "head": "#191919",
-    "accent": "#00B8D4",
+    "accent": "#008194",
     "muted": "#7B7F83"
    },
    "sizes": {
@@ -938,7 +938,7 @@
     "body": "#333333",
     "head": "#1a1a1a",
     "accent": "#4a4a4a",
-    "muted": "#999999"
+    "muted": "#8D8D8D"
    },
    "sizes": {
     "body": 16,
@@ -974,7 +974,7 @@
     "body": "rgba(0,0,0,0.85)",
     "head": "#34495e",
     "accent": "#5d6d7e",
-    "muted": "#95a5a6"
+    "muted": "#808E8F"
    },
    "sizes": {
     "body": 15,
@@ -1010,7 +1010,7 @@
     "body": "#443c31",
     "head": "#6b4a2f",
     "accent": "#8b5a2b",
-    "muted": "#a09684"
+    "muted": "#968D7C"
    },
    "sizes": {
     "body": 16,
@@ -1262,7 +1262,7 @@
     "body": "rgba(0,0,0,0.88)",
     "head": "#1a1a1a",
     "accent": "#3a3a3a",
-    "muted": "#999999"
+    "muted": "#8D8D8D"
    },
    "sizes": {
     "body": 16,
@@ -1303,7 +1303,7 @@
     "body": "#3d372f",
     "head": "#2b251e",
     "accent": "#8a6d4b",
-    "muted": "#a59b8c"
+    "muted": "#958C7E"
    },
    "sizes": {
     "body": 16,
