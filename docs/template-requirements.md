@@ -1,4 +1,4 @@
-# 模板发文要求规范 · Template Requirements v1.4.0
+# 模板发文要求规范 · Template Requirements v1.5.0
 
 > 给 AI 看的**执行规范**：选定模板后，渲染必须**严格按下表参数执行**，不得擅自改字号、行高、缩进、强调方式。
 > 模板不是"参考风格"，是**硬性要求**。参数即契约。
@@ -22,7 +22,7 @@
 | 新闻深度 | 深度报道、调查文章、快讯、纪实特稿 |
 | 读书人文 | 书评、阅读笔记、复盘手账、人文随笔 |
 
-## 26 套模板硬性要求总表
+## 37 套模板硬性要求总表
 
 渲染任一模板时，以下参数**逐字执行**（来源：`renderers/wechat/templates.json`，与站点引擎一致）。
 
@@ -45,6 +45,7 @@
 | tech-green | 青绿量子 | card | 16px | 2 | 0 | 左 | 强调色 | ▍小节条 | 强调色块 | ━━━━ |
 | tech-ink | 墨黑评测 | card | 15px | 27px | 0 | 左 | 加粗 | ▍小节条 | 普通 | ───── |
 | tech-flame | 橙焰实测 | editorial | 16px | 1.75em | 0 | 左 | 加粗 | 普通 | 强调色块 | ───── |
+| size-compact | 小字紧凑 | minimal | 13px | 1.7em | 0 | 左 | 强调色 | 条 | 普通 | ─ ─ ─ |
 
 ### 新闻深度
 
@@ -56,6 +57,7 @@
 | news-blueprint | 公文蓝章 | newspaper | 17px | 1.8em | 0 | 两端 | 强调色 | ▍小节条 | 强调色块 | ───── |
 | news-morning | 晨报快讯 | minimal | 16px | 1.75em | 0 | 两端 | 强调色 | 01/02 编号 | 普通 | ───── |
 | news-drill | 调查深蓝 | editorial | 16px | 1.75em | 0 | 两端 | 强调色 | ▍小节条 | 强调色块 | ───── |
+| size-hero | 巨型标题 | editorial | 16px | 1.9em | 0 | 两端 | 强调色 | 编号 | 强调色块 | ━━━━━━━━ |
 
 ### 读书人文
 
@@ -66,6 +68,7 @@
 | read-quote | 书签金句 | handnote | 17px | 25.6px | 2em | 两端 | 加粗 | 居中 | 强调色块 | ━━━━ |
 | read-ledger | 复盘手账 | handnote | 15px | 2em | 0 | 两端 | 加粗 | 01/02 编号 | 黑底块 | ✦ ✦ ✦ |
 | read-scroll | 天工书评 | magazine | 16px | 2em | 2em | 两端 | 加粗 | 居中 | 普通 | ━━━━ |
+| life-rebirth | 重生·生活美学 | magazine | 15px | 1.75em | 0 | 两端 | 强调色 | 编号 | 强调色块 | ━━━━ |
 
 ### 通用
 
@@ -73,6 +76,14 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | plain-text | 白纸黑字 | minimal | 16px | 2em | 2em | 两端 | 加粗 | 普通 | 普通 | · · · |
 | center-simple | 全居中简约 | minimal | 16px | 2em | 0 | 居中 | 加粗 | 居中 | 普通 | · · · |
+| plain-ink | 墨韵素言 | plain | 16px | 2em | 2em | 两端 | 加粗 | 普通 | 普通 | 无 |
+| plain-silk | 素笺静读 | plain | 15px | 1.9em | 2em | 两端 | 加粗 | 普通 | 普通 | 无 |
+| plain-kai | 楷体温润 | plain | 16px | 2em | 2em | 两端 | 加粗 | 普通 | 普通 | 无 |
+| plain-sans | 极简黑体 | plain | 16px | 1.9em | 0 | 左 | 加粗 | 普通 | 普通 | 无 |
+| plain-h2-body | 题文至简 | plain | 16px | 2em | 0 | 两端 | 加粗 | 普通 | 普通 | 无 |
+| plain-body-only | 纯粹正文 | plain | 16px | 2.05em | 2em | 两端 | 加粗 | 普通 | 普通 | 无 |
+| size-large | 大字舒展 | minimal | 19px | 2em | 0 | 两端 | 强调色 | 左侧条 | 强调色块 | ━━━━━━ |
+| size-contrast | 层级强对比 | newspaper | 14px | 1.85em | 0 | 两端 | 强调色 | 居中 | 强调色块 | ◆ ◆ ◆ |
 
 ### 公文
 
@@ -107,7 +118,7 @@
 5. **图片必带图注** `![图注](URL)`，caption 字号按模板表（11–15px）。
 6. **数据一律 `::stat`**，不用正文硬写"阅读 1.2 万"。
 7. **分割符按模板表**，不得混用（┃/✦/· 三系不混）。
-8. **配色只换不造**：`::theme|主题名` 换 8 组预设色，不改模板自带的 accent 结构。
+8. **配色只换不造**：`::theme|主题名` 换 20 组预设色，不改模板自带的 accent 结构。
 9. 文章结构识别照旧：标题→#、章节→##、引用→::quote、数据→::stat、步骤→::steps、清单→::checklist、待补素材→::placeholder。
 10. 渲染后必须 `validate_html` 校验通过才交付。
 11. **中文排版：正文段落首行缩进两格**——用 `::indent|2em`（含首段导语）；不需要缩进的模板（居中类如 center-simple）用 `::indent|none` 显式关闭。

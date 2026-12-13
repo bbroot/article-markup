@@ -28,7 +28,7 @@
   "license": "free | premium（premium 需定价字段）",
   "vibe": "一句话气质描述（10–25 字：什么场景、什么感觉，如「青蓝图注、2em 行距、居中章节，慢读感」）",
   "source": "灵感来源（如「三联生活周刊」「Coolors · Ocean Blue Serenity」）——真实出处，不编",
-  "layout": "magazine | card | zen | minimal | editorial | newspaper | dark | handnote（8 种结构之一）",
+  "layout": "magazine | card | zen | minimal | editorial | newspaper | dark | handnote | plain（9 种结构之一）",
   "fontFamily": "字体栈（平台白名单内，第一个是主字体）",
   "colors": {
     "body": "正文色（rgba(0,0,0,0.9) 或 #hex，禁纯黑 #000000）",
