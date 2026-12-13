@@ -1,6 +1,6 @@
 {
  "name": "AML 微信渲染器模板注册表",
- "version": "1.5.0",
+ "version": "1.6.0",
  "description": "AML 微信渲染器的模板注册表（结构 layout × 字号 × 配色 × 组件样式），26 套",
  "note": "license=free 的模板任何人可用；premium 模板仅站点会员可用（开源仓库只导出结构定义，不含站点会员权益）",
  "templates": [
@@ -37,7 +37,8 @@
    "quoteStyle": "accent",
    "emphasis": "accent",
    "divider": "━━━━",
-   "ending": true
+   "ending": true,
+   "pullquoteAlign": "center"
   },
   {
    "id": "life-warm",
@@ -107,7 +108,8 @@
    "quoteStyle": "plain",
    "emphasis": "bold",
    "divider": "─────",
-   "ending": true
+   "ending": true,
+   "pullquoteAlign": "center"
   },
   {
    "id": "tech-minimal",
@@ -352,7 +354,8 @@
    "quoteStyle": "accent",
    "emphasis": "accent",
    "divider": "━━━━",
-   "ending": true
+   "ending": true,
+   "pullquoteAlign": "center"
   },
   {
    "id": "read-classic",
@@ -387,7 +390,8 @@
    "quoteStyle": "plain",
    "emphasis": "bold",
    "divider": "─────",
-   "ending": true
+   "ending": true,
+   "pullquoteAlign": "center"
   },
   {
    "id": "read-quote",
@@ -668,7 +672,8 @@
    "quoteStyle": "plain",
    "emphasis": "bold",
    "divider": "━━━━",
-   "ending": true
+   "ending": true,
+   "pullquoteAlign": "center"
   },
   {
    "id": "news-drill",
@@ -738,7 +743,8 @@
    "quoteStyle": "plain",
    "emphasis": "bold",
    "divider": "· · ·",
-   "ending": true
+   "ending": true,
+   "pullquoteAlign": "center"
   },
   {
    "id": "plain-text",
